@@ -1,0 +1,1 @@
+The rail spacing is supposed to be 16 inches i think i had it at like 16.125 or something in the drawing, trying to get unnessacarily tight tolerances. it's fine as long as you weld the rails on at 16 inch spacing and don't go off the location of the tubes.
